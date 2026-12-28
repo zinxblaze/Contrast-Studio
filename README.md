@@ -4,6 +4,8 @@ A small, dependency-free WCAG text contrast checker. Pick foreground and backgro
 
 **[Open the app](https://contrast-studio-7oh.pages.dev/)** · No account, upload, analytics, or external runtime dependency.
 
+**[Download the offline ZIP](https://github.com/zinxblaze/contrast-studio/archive/refs/heads/main.zip)** · Extract the entire ZIP, then open `index.html` in your browser. Keep the files together. No installation is required.
+
 ## Run locally
 
 Open `index.html` in a modern browser. The app uses local JavaScript and CSS files and does not need a build step or web server.
